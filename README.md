@@ -2,16 +2,17 @@
 
 **A first-person survival builder for Windows PC, set on the Roman Danube frontier in the 440s AD.**
 
-Attila's Huns are on the move, and you have led a band of refugees to the empty frontier. Place your Hearth,
-gather wood, stone and flint, craft tools and weapons, and raise walls round the fire before the Huns come. They
-come on the night of every fifth day, more of them each time. Keep the Hearth burning: if it is destroyed, the
-settlement is lost.
+Attila's Huns are on the move, and you have led a band of refugees to the empty frontier. Place your Hearth, gather
+wood, stone and flint, and raise walls round the fire. Farm the land, and others will come to live by it, take up jobs
+and stand guard with you. The Huns come on the night of every fifth day, and in greater numbers as time goes on. Keep the Hearth
+burning: if it is destroyed, the settlement is lost.
 
-![A meadow on the frontier, with pines and snow-capped mountains beyond](screenshots/landscape.png)
+![A settlement at dusk, with its stone ring round the Hearth](screenshots/settlement-dusk.png)
 
-> **Early version.** 0.1 is the first playable build: a complete loop from placing your Hearth to holding off
-> the raids, until one of them breaks through. The art is placeholder and there is little sound yet, and plenty
-> will change. See [What's coming](#whats-coming). Feedback is very welcome.
+> **Version 0.2.0 is a big step from 0.1.** Farming, settlers and their jobs, iron and steel, caves, ruins, Hun war camps,
+> archers, torchbearers, rams, horsemen and chieftains are new, and so are the art, the sound, the menus and three levels
+> of difficulty. You can play from an empty meadow to a stone stronghold, for as long as your Hearth stands. It is still in
+> development, and feedback is very welcome.
 
 This repository only hosts the downloads. The game's source code is private.
 
@@ -31,140 +32,123 @@ This repository only hosts the downloads. The game's source code is private.
 **Windows SmartScreen warning.** The game isn't signed, so the first time you run it Windows may say "Windows
 protected your PC". Click **More info**, then **Run anyway**. You need to do this once for each version.
 
-**Needs:** Windows 10 or 11, 64-bit, and a graphics card that supports DirectX 12. The game opens in a 1280x720
-window that you can resize.
+**Needs:** Windows 10 or 11, 64-bit, and a graphics card that supports DirectX 12. The window size, full screen and the
+graphics level are under **Settings**.
 
-To remove the game, delete its folder. Saves are kept in
-`%USERPROFILE%\AppData\LocalLow\will285\Hearth and Horde\saves`; delete that folder too to remove them.
+**Saves from version 0.1** still load, on the world they were made on: that one has no caves to enter, no ruins and no war
+camps. Start a new game to see those.
+
+To remove the game, delete its folder. Saves, settings and achievements are kept in
+`%USERPROFILE%\AppData\LocalLow\will285\Hearth and Horde`; delete that folder too to remove them.
 
 ## Features
 
 ### A new frontier from every seed
 
-Each game is played on a world about 2 km across, grown from a seed: rolling meadow and pine woods, rocky
-hills, cliffs and snow-capped mountains, closed in by mountains or the river. Type a number or a word as the seed
-on the title screen, or leave it empty for a random one. The same seed always makes the same world, so you can
-play a good one again or share it.
+Each game is played on a world about 2 km across, grown from a seed: meadow and pine woods, rocky hills, cliffs and
+snow-capped mountains, closed in by mountains or the river. Type a number or a word as the seed, or leave it empty for a
+random one. The same seed always makes the same world, so you can play a good one again or share it.
 
-- Days last about 18 minutes, with a sun and moon crossing the sky and nights dark enough to matter.
-- Trees, rocks, flint and berry bushes are scattered over the land, with iron ore outcrops in the hills for later
-  versions.
+- **Three difficulties.** Gentle has smaller raids, slower hunger and refugees who join more readily; Standard is the game
+  as it is meant to be; at Harsh the raids grow much bigger. Days can be short, standard or long.
+- **A map and a compass** that fill in as you explore.
 
-![The title screen, with the world seed](screenshots/title.png)
-
-### Gather, craft and keep yourself alive
-
-You start with nothing but the Hearth kit. Pick up sticks and stones by hand, then craft your first tools: a flint
-axe fells trees for wood, and a flint pick breaks rock for stone. Simple things are made by hand from the
-inventory screen; better ones need a **workbench** nearby.
-
-- Six recipes to start: flint axe, flint pick, spear, club, workbench and torches. The crafting panel shows what
-  each one needs and what you're missing.
-- A 32-slot inventory with an 8-slot hotbar.
-- **Health, hunger and stamina.** Eat berries to keep hunger off; when it runs out you starve. Sprinting and
-  swinging cost stamina, and long falls hurt.
-- If you die, your things stay in a bag where you fell, and you come back at your Hearth after 10 seconds with
-  half your health and hunger. Go back for the bag.
-
-![The inventory and crafting screen](screenshots/crafting.png)
+![Woods on the frontier](screenshots/landscape.png)
 
 ### Build round the Hearth
 
-The Hearth is the heart of the settlement. You place it once, it can't be moved or demolished, and everything
-you build has to stand within 40 metres of it.
+- **Snap-together pieces**: foundations, walls, doors, gates, floors, stairs, roofs, spike rows and guard posts, with a
+  ghost that shows where a piece will stand, what it costs and, when it won't fit, why.
+- **Wattle, timber, stone.** Raise the Hearth to build in tougher materials, reach further out and house up to 14
+  settlers. Pieces are upgraded where they stand.
+- **Fire.** Wattle burns fast and spreads, timber slowly, stone not at all. Keep a well and a bucket at hand.
 
-- **Snap-together pieces** on a grid: foundations, wattle walls, doorways, doors and gates that open and close,
-  floors, stairs and thatch roofs, and rows of sharpened spikes.
-- **Build mode** shows a green or red ghost of the piece, with the cost and, when it won't fit, the reason.
-  Demolish a piece to get half its materials back.
-- **Flatten ground** levels a rough site for building.
-- Every piece has hit points. Break one and whatever rests on it comes down too.
-- A practice dummy to try your weapons on.
+![Build mode inside a stone ring](screenshots/build.png)
 
-![Build mode, with a foundation's ghost and the build menu](screenshots/build.png)
+### Farms and the people who come
 
-![A small walled base with its door open and a row of spikes](screenshots/base.png)
+Dig farm plots, sow grain and peas, and cook them into food that fills. When a bed stands free and there is food in the
+chests, a refugee comes at dawn and settles in.
 
-### Spears, clubs and Hun raiders
+- **Jobs.** Farmers, woodcutters, builders, cooks, miners, smiths and guards take up the work sites you build and get on
+  with it by themselves. Change anyone's job from the settlement screen.
+- **Guards and the bell.** Guards fight with the weapons in your chests; give them bows and a raised platform and they
+  shoot over the wall. Ring the bell to call everyone to arms. Settlers who die are gone for good.
 
-Fight in first person with a **spear**, which reaches further, or a **club**, which hits harder. Each weapon
-has its own reach, damage, swing speed and stamina cost.
+![Farmers and guards by the walls, with crops in the plots](screenshots/farm.png)
 
-The Huns come on foot. Each raider finds its own way to your Hearth and goes for it. Wall it in and they get as
-close as they can, then hack down whatever stands between them and the fire. A raider turns on you if you
-strike it or come too close, and spike rows wound any raider that pushes against them. When a raider falls it
-drops what it carried.
+![The settlement screen](screenshots/settlement.png)
 
-![The Hearth, shown at full strength on the crosshair](screenshots/hearth.png)
+### From flint to steel
+
+Start with sticks and flint. Then build a workbench, a charcoal kiln, a bloomery and a forge: iron tools, swords, bows
+and mail, and at the highest Hearth level, steel.
+
+![The forge](screenshots/forge.png)
+
+### Caves, ruins and war camps
+
+- **Caves** under the mountains hold iron, wolves, and a bear in the deepest chamber. Bring a torch.
+- **Roman ruins** out in the wilds hold cut stone, scrap iron and strongboxes.
+- **Hun war camps** are where the raids come from. Break in and strike down a camp's standard, and the next raid it sends
+  is much smaller.
+
+![A cave mouth in the hillside](screenshots/cave.png)
 
 ### A raid every fifth night
 
-- **Warning.** On the day before a raid, Hun scouts appear on the side the raid will come from, and the HUD
-  names that side, so you know which wall to shore up.
-- **Raids grow.** Each raid is bigger than the last, and grows with what your settlement is worth. Raiders come
-  in groups through the first half of the night, from 100 to 140 metres out.
-- **How a raid ends.** Kill every raider to repel it, or hold until dawn, when the survivors pull back. If the
-  Hearth falls, the raid is lost, and so is the settlement.
-- The raid line under the clock shows how many raiders are left and how the Hearth is holding, and the Hearth
-  itself darkens and its fire dies down as it takes damage.
+Scouts show the day before which side the Huns will come from. Then they come, after dark, and
+the raids grow with their number and with your settlement, up to a limit:
 
-![Hun scouts seen on the day before the raid](screenshots/scouts.png)
+- raiders on foot who hack down whatever stands between them and your fire,
+- archers, and torchbearers who set light to what burns,
+- a ram and its crew for your gate,
+- horse archers who ride circles round you,
+- and every fourth raid, a chieftain under his own banner.
 
-![A raid at night, with the raid line under the clock](screenshots/raid.png)
+![Huns set light to a hut outside the walls](screenshots/raid.png)
 
-### When the Hearth falls
+Kill them all, or hold until dawn. When the Hearth falls, the settlement is lost, and the last page tells you how long it
+stood.
 
-The game over screen tells you how the settlement was lost and how long it lasted: days survived, raids repelled
-and survived, and the world seed. Start a new game in a fresh world straight from there, or go back to the
-title.
+### The rest
 
-![The game over screen](screenshots/game-over.png)
+- A short list of things to do leads you to the first raid, and How to Play has everything else.
+- Three save slots and an autosave at every dawn.
+- Twenty achievements.
+- Settings for the keys, the mouse, graphics, sound, the size of the text and the sway of the camera. The menus can be
+  used with a keyboard or a gamepad.
 
-### Saves and help
-
-- Three save slots and an autosave at every dawn. Save from the pause menu; **Continue** and **Load** are on
-  the title screen. A lost settlement's autosave is kept but can't be carried on.
-- **How to Play**, on the title screen and in the pause menu, covers the goal, the days and raids, gathering,
-  building, fighting and the controls.
-
-![The How to Play page](screenshots/how-to-play.png)
+![The title screen](screenshots/title.png)
 
 ## Controls
 
-| Action | Key |
-| --- | --- |
-| Move, look | W A S D, mouse |
-| Sprint, jump | Shift, Space |
-| Strike or gather | Left click |
-| Eat the food in hand | Right click |
-| Pick up, open a door, use a station | E |
-| Inventory and crafting | Tab or I |
-| Hotbar | 1 to 8, or the mouse wheel |
-| Drop what's in hand | Q |
-| Build | B, then the mouse wheel picks a piece and left click places it |
-| Turn stairs, demolish (in build mode) | R, X |
-| Pause | Esc |
+These are the keys the game starts with. Keys and mouse buttons can be changed under **Settings**; the mouse wheel and the
+gamepad's buttons stay as they are.
+
+| Action | Keyboard and mouse | Gamepad |
+| --- | --- | --- |
+| Move, look | W A S D, mouse | Left stick, right stick |
+| Sprint, jump | Shift, Space | Press left stick, A |
+| Strike or gather; draw a bow | Left click | Right trigger |
+| Eat or wear what's in hand | Right click | Left trigger |
+| Pick up, open, sow, use a station, ring the bell | E | X |
+| Inventory and crafting | Tab or I | View |
+| Settlement and event log | L | D-pad left |
+| Raise the Hearth or a piece | U | Y |
+| Hotbar | 1 to 8, or the mouse wheel | Shoulder buttons |
+| Drop what's in hand | Q | B |
+| Build | B, then the wheel picks a piece and left click places it | D-pad up |
+| Turn stairs, demolish (in build mode) | R, X | D-pad right, D-pad down |
+| Map | M | Press right stick |
+| Pause | Esc | Menu |
 
 ## What's coming
 
-Hearth and Horde is in active development. These are the plans for later versions. They are plans, not
-promises: details will change, and some may not make it.
-
-**A settlement that runs itself.** Farming, and refugees who arrive when there is food to spare and a bed free.
-Settlers take jobs (farmer, woodcutter, miner, builder, cook, guard) and work on their own; guards fight in the
-raids, and everyone else shelters or takes up arms when you ring the bell. Settlers have names and die for good.
-Upgrading the Hearth unlocks more and makes room for more people.
-
-**More to find and fight.** Cave interiors to explore under the mountains, and metalwork: iron and then steel
-tools and weapons from a furnace and a forge, and walls from wattle to timber palisade to stone. Roman ruins to
-salvage, and Hun war camps out on the map that you can raid to weaken the next attack. New Hun raiders: archers,
-torchbearers who burn wood, rams that break gates, mounted archers, and a chieftain every fourth raid.
-
-**Polish.** Proper menus and settings, sound and music, an art pass, and a balanced game from start to finish.
-
-**Later.** A release on Steam, then co-op for two to four players.
+Nothing is promised. What comes next depends on what players say about this version: it may be a release on Steam, more
+polish, or co-op for two to four players.
 
 ## Feedback
 
 Found a bug or have an idea? Open an [issue](../../issues). It helps to say which version you downloaded and, for
-anything about a particular world, the world seed (shown on the game over screen).
+anything about a particular world, the world seed (shown on the pause menu and the game over screen).
