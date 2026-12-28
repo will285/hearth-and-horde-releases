@@ -9,14 +9,13 @@ burning: if it is destroyed, the settlement is lost.
 
 ![A settlement at dusk, with its stone ring round the Hearth](screenshots/settlement-dusk.png)
 
-> **Version 0.2.0 is a big step from 0.1.** Farming, settlers and their jobs, iron and steel, caves, ruins, Hun war camps,
-> archers, torchbearers, rams, horsemen and chieftains are new, and so are the art, the sound, the menus and three levels
-> of difficulty. You can play from an empty meadow to a stone stronghold, for as long as your Hearth stands. It is still in
-> development, and feedback is very welcome.
+> **Version 0.3.0 brings your friends.** Up to four of you can build, farm and hold the walls of one settlement together, over
+> the internet with a short code or on your own network. It is still in development, and feedback is very welcome.
 
 This repository only hosts the downloads. The game's source code is private.
 
 - [Download and run](#download-and-run)
+- [Playing together](#playing-together)
 - [Features](#features)
 - [Controls](#controls)
 - [What's coming](#whats-coming)
@@ -35,11 +34,39 @@ protected your PC". Click **More info**, then **Run anyway**. You need to do thi
 **Needs:** Windows 10 or 11, 64-bit, and a graphics card that supports DirectX 12. The window size, full screen and the
 graphics level are under **Settings**.
 
-**Saves from version 0.1** still load, on the world they were made on: that one has no caves to enter, no ruins and no war
+**Saves from version 0.2** load as they are, and can be hosted for friends. **Saves from version 0.1** still load, on the world they were made on: that one has no caves to enter, no ruins and no war
 camps. Start a new game to see those.
 
 To remove the game, delete its folder. Saves, settings and achievements are kept in
 `%USERPROFILE%\AppData\LocalLow\will285\Hearth and Horde`; delete that folder too to remove them.
+
+## Playing together
+
+Two to four players share one settlement. One of you hosts; the others join. Everybody needs the same version of the game.
+
+**Over the internet**
+
+1. The host opens **Play Together** on the title page, chooses **Online, by a code** under "How friends join", and hosts a new game or a saved one.
+2. The game shows a code of six letters and digits, also in the pause menu, with a button to copy it. Send it to your friends.
+3. They open **Play Together**, choose the same way, type the code and press **Join**.
+
+**On your own network**
+
+1. The host chooses **On your network** instead. Windows may ask whether to let the game through the firewall the first time: allow it on private networks.
+2. The friends choose it too, and type the address that the host finds on the Play Together page.
+
+**Good to know**
+
+- The host's machine runs the game. When the host leaves, it ends for everyone; the host's save keeps every player's character and things for next time.
+- Raids grow with the number of players.
+- Opening a menu doesn't stop the game while others are in it.
+- If a friend's connection breaks, the game tries for half a minute to bring them back to where they stood.
+
+**What goes online.** Nothing at all when you play alone, or by address on your own network, where the game talks only to your friends' machines. When you host online or join by a code, the game uses Unity's online services: it signs in
+without an account or a name, and the game's traffic, with the names you gave yourselves, goes through Unity's relay. Unity's services see your IP address, as any website does, and keep an id for your machine. If you are
+under 13, don't play online.
+
+Online play is new, and so far it has only been tried on one machine, not yet between two homes. If joining fails or something looks different on your two screens, please open an [issue](../../issues).
 
 ## Features
 
@@ -145,8 +172,8 @@ gamepad's buttons stay as they are.
 
 ## What's coming
 
-Nothing is promised. What comes next depends on what players say about this version: it may be a release on Steam, more
-polish, or co-op for two to four players.
+Nothing is promised, and what players say about this version counts. Next is work on making the settlement a fortress against
+the Huns. A release on Steam may come later.
 
 ## Feedback
 
